@@ -1,0 +1,45 @@
+{
+  "users": {
+    "Neeraj": {
+      "salt": "5413e03842e79c7e11bbd8827f92ce68",
+      "password_hash": "adf68de2e79201961928fc71622d70a37edbd0508debb754ee0ff634983d221e",
+      "created_at": "2025-08-25T03:27:51.010116Z"
+    },
+    "THEMURLI": {
+      "salt": "5746753d8156a6e354caf6d0fe7273e3",
+      "password_hash": "d27b30ebaf55a8de9ad116dc640eda412dc41f2bb296b537f9d69b87a620ac4a",
+      "created_at": "2025-09-19T03:17:02.636529Z"
+    },
+    "TEST": {
+      "salt": "c0c88b5c5132092e87dd84816a6477d6",
+      "password_hash": "7d7044278b700eb21739ea7e05b56de4925b61a7c701815872d749ea23af69cb",
+      "created_at": "2025-09-29T05:50:06.936121Z"
+    },
+    "TEST2": {
+      "salt": "210336b73759dbe8a73f40b840988412",
+      "password_hash": "aab6fb9761933918a050ca3626483f4813edbbbce77d6fd40baf699ab4a619e7",
+      "created_at": "2026-05-09T09:18:05.527913Z"
+    },
+    "NISHANT": {
+      "salt": "87836b31b99ae155be37896b3065f8c3",
+      "password_hash": "0d6aef1212ab7a24b7a63ae37b0af271ec823a9d06409de85ba616a51fb2c34e",
+      "created_at": "2026-05-09T16:55:34.537016Z"
+    },
+    "THEHERO": {
+      "salt": "5d6245aa9a293403f4633c033b5f9d55",
+      "password_hash": "61a1664ec6bb4db67e828a4a0d29fe6ac269270b85c78a9478e1baf0abf7b240",
+      "created_at": "2026-10-29T03:14:46.678459Z"
+    },
+    "TEST3": {
+      "salt": "3982049bd783774af568e5123eac1a64",
+      "password_hash": "42416e26143d52ac99f92fa5e172d47f8f9b55c0293927b12e649350b99b78c6",
+      "created_at": "2026-10-29T03:24:54.827523Z"
+    },
+    "admin": {
+      "salt": "80339969bb5799c1daec8dd8bed3f93c",
+      "password_hash": "46820178ec309b01b5657443387f41a58a6ba8692d9d2aea3371fc19671df951",
+      "is_admin": true,
+      "created_at": "2026-10-29T03:28:28.255524Z"
+    }
+  }
+}

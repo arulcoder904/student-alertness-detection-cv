@@ -1,0 +1,24 @@
+{
+  "telegram": {
+    "bot_token": "7624207219:AAEGJlDT0y1vREmwofdABkkrK6COjIz3QAc",
+    "chat_id": "674489168",
+    "enabled": true,
+    "eye_alerts": true,
+    "yawn_alerts": true
+  },
+  "email": {
+    "smtp_host": "smtp.gmail.com",
+    "smtp_port": 587,
+    "username": "themurlidar@gmail.com",
+    "password": "jpmlvnbfcxvnxqse",
+    "recipient": "themurlidar@gmail.com",
+    "enabled": true,
+    "use_tls": true
+  },
+  "thresholds": {
+    "eye_thresh": 0.25,
+    "mouth_thresh": 0.38,
+    "frame_check": 20,
+    "alert_cooldown": 300
+  }
+}
